@@ -14,13 +14,13 @@ This repository contains the completed Data Science internship tasks for **CodeA
 │   │   └── Iris.csv
 │   ├── Task 1 (Iris Flower classification).ipynb
 │   └── requirments.txt
-├── CodeAlpha_Car_Price_Prediction_with_Machine_Learning/
+├── CodeAlpha_Car_Price_Prediction/
 │   ├── Clean Data/
 │   │   └── car data.csv
 │   ├── Pictures/
 │   ├── Task 3 car price prediction with Machine learning.ipynb
 │   └── requirments.txt
-└── CodeAlpha_Sales_Prediction_using_python/
+└── CodeAlpha_Sales_Prediction/
     ├── Clean Data/
     │   └── Advertising.csv
     ├── Pictures/
@@ -47,14 +47,14 @@ This repository contains the completed Data Science internship tasks for **CodeA
 - **Libraries:** `pandas`, `numpy`, `matplotlib`, `seaborn`.
 
 ### Task 3: Car Price Prediction with Machine Learning
-- **Folder:** `CodeAlpha_Car_Price_Prediction_with_Machine_Learning`
+- **Folder:** `CodeAlpha_Car_Price_Prediction`
 - **Dataset:** `car data.csv`
 - **Summary:** Predicts car selling prices using a preprocessing pipeline (`SimpleImputer`, `OneHotEncoder`, `ColumnTransformer`) and `LinearRegression`, evaluated with RMSE and $R^2$ score.
 - **Visualizations:** Saved in `Pictures/` (actual vs. predicted prices, car age vs. selling price, correlation heatmap, fuel type & transmission breakdowns).
 - **Libraries:** `pandas`, `numpy`, `seaborn`, `matplotlib`, `scikit-learn`.
 
 ### Task 4: Sales Prediction using Python
-- **Folder:** `CodeAlpha_Sales_Prediction_using_python`
+- **Folder:** `CodeAlpha_Sales_Prediction`
 - **Dataset:** `Advertising.csv`
 - **Summary:** Forecasts sales based on TV, radio, and newspaper advertising spend. Compares `LinearRegression`, `RandomForestRegressor`, and `GradientBoostingRegressor` using $R^2$ and RMSE, along with feature importance and budget analysis.
 - **Visualizations:** Saved in `Pictures/` (`eda_sales.png`, `budget_analysis.png`, `actual_vs_predicted.png`, `feature_importance.png`).
