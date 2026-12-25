@@ -7,20 +7,12 @@ This repository contains the completed Data Science internship tasks for **CodeA
 ```text
 .
 ├── 1.csv
-├── 2(1).csv
-├── 2.csv
 ├── 3.csv
 ├── 4.csv
 ├── CodeAlpha Iris Flower Classification/
 │   ├── Clean Data/
 │   │   └── Iris.csv
 │   ├── Task 1 (Iris Flower classification).ipynb
-│   └── requirments.txt
-├── CodeAlpha Unemployment Analysis with python/
-│   ├── Clean Data/
-│   │   └── unemployment_in_india.csv
-│   ├── Pictures/
-│   ├── Task 2 Unemployment Analysis with Python.ipynb
 │   └── requirments.txt
 ├── CodeAlpha Car Price Prediction with Machine Learning/
 │   ├── Clean Data/
@@ -74,7 +66,7 @@ This repository contains the completed Data Science internship tasks for **CodeA
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/kaustubhtripathi-1012/CodeAlpha_Data_Science.git
+   git clone https://github.com/nikhilpandey7038/CodeAlpha_Data_Science.git
    cd CodeAlpha_Data_Science
    ```
 
